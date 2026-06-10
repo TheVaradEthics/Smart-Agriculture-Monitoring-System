@@ -246,8 +246,7 @@ Timestamp,Temperature(C),Humidity(%),Soil_Moisture,Light_Intensity,Water_Level(%
 * **Predictive Machine Learning Modeling**: Utilize stored historical logs to build regression pipelines. This enables the platform to forecast soil dry-out rates as a function of temperature and lux data, transforming simple thresholds into a predictive irrigation engine.
 
 
-* 
-**Agricultural Extensions**: Integrate pH balances, electrical conductivity tracking, and ultrasonic water level depth checks.
+* **Agricultural Extensions**: Integrate pH balances, electrical conductivity tracking, and ultrasonic water level depth checks.
 
 
 
