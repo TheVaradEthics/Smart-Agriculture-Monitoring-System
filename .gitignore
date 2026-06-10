@@ -1,0 +1,52 @@
+# =========================
+# Python / FastAPI Backend
+# =========================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.env
+
+# Project Specific Data
+# Ignore the generated telemetry logs so you don't push massive CSVs to GitHub
+backend/sensor_logs.csv
+
+# =========================
+# Node.js / React Frontend
+# =========================
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+react-frontend/dist/
+react-frontend/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# OS / Editor Files
+# =========================
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
